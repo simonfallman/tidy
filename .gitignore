@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Tidy local data
+tidy_config.json
+
+# Claude Code internal guide
+CLAUDE.md

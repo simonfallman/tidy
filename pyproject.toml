@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tidy-files"
+version = "0.1.0"
+description = "AI-powered file organizer CLI for Mac"
+requires-python = ">=3.11"
+dependencies = [
+    "boto3",
+    "rich",
+    "pyfiglet",
+]
+
+[project.scripts]
+tidyai = "tidy:run_repl"
+
+[tool.setuptools]
+py-modules = ["tidy", "scanner", "ai", "organizer", "ui", "history", "notify"]
